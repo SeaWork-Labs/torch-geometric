@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "这份 PyTorch Geometric（PyG）指南帮助开发者针对复杂图数据构建、训练和解释图神经网络。它涵盖消息传递、异构图和自定义数据集，使团队能够处理图结构并推进 GNN 研究。"
+}
